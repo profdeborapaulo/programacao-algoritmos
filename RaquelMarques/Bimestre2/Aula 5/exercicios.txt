@@ -1,0 +1,35 @@
+1-Usando condicional encadeada, resolva com JavaScript e Fluxograma.
+ 
+-Criar um programa que classifica a nota de um aluno em conceitos (MB, B, R, I, NA).
+-Se a  nota for maior ou igual a 90:  menção "MB"
+-Se a nota for maior ou igual a 80: menção "B"; 
+-Se a nota for maior ou igual a  70: menção "R";
+-Se a nota for maior ou  igual a 60: menção "I"
+-Senão atender aos critérios anteriores, menção: "NA"
+
+2. Desenvolva um programa que valide o login de um usuario.
+se o usuario digitar no login: admin e na senha 1234, vai mostrar
+na tela: "usuario logado com sucesso!", caso contrario, aparecera a mensagem:"acesso negado!".
+
+3- Uma empresa e-commerce deseja atualizar o seu sistema de 
+entrega.para isso, sera nescessario desenvolver um programa
+que avalie a distancia entre o centro de distribuição e a cidade de destino
+para determinar a viabilidade de entrega e o valor do frete.
+Regras do negocio: o calculo do frete e a disponibilidade do serviço são
+baseadas na distancia em quilometros (km), conforme segue:
+
+-Até 120km: A entrega é realizada e o frete é calculado, sendo R$2,00 por km
+-De até 121Km a 300Km: a entrega é realizada e o frete É calculado, sendo R$2,00 por km
+-Acima de 300km: A entrega não é realizada na região
+Ao final, o programa devera exibir como saida:
+- Se a entrega for gratis: informar que o frete é gratuito
+-Se houver cobrança: exibir valor total do frete em formato de R$:
+- Se estiver fora da região da area de cobertura: informar que a empresa não realiza entrgar na região.
+
+4- Uma academia de natação precisa de um sistema que orgganize a categoria dos 
+seus atletas, conforme a idade:
+- menor que 5: "categoria nao permitida!";
+- maior ou igual a 5 e menor ou igual a 7: "categoria Infantil A";
+- maior que 7 e menor ou igual a 14: "Categoria Infantil b";
+- maior de 14 e menor ou igual a 17: ""categoria infanto juvenil";
+- Caso contrario:" categoria senior";
